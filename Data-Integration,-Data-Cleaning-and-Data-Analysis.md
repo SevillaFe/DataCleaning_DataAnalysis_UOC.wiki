@@ -22,7 +22,25 @@ This practice, a case study is developed to learn how to identify the relevant d
 
 ### 5. Libraries
 
-* 
+* library(readr): Providing a fast and friendly way to read rectangular data ('csv'). 
+* library(knitr): A General-Purpose Package for Dynamic Report Generation in R.
+* library(tinytex): Helper Functions to Install and Maintain 'TeX Live', and Compile 'LaTeX' Documents. 
+* library(kableExtra): Construct Complex Table with 'kable' and Pipe Syntax. Build complex HTML or 'LaTeX' tables 
+* library(tidyverse): Collection of R packages designed for data science.
+* library(scales): Graphical scales map data to aesthetics, and provide methods for automatically determining breaks and labels for axes
+* library(dplyr): tool for working with data frame like objects, both in memory and out of memory.
+* library(tables): Computes and displays complex tables of summary statistics
+* library(ggplot2): A system for 'declaratively' creating graphics, based on "The Grammar of Graphics"
+* library(ggExtra): Package for adding marginal histograms to ggplot2
+* library(magrittr): Provides a mechanism for chaining commands with a new forward-pipe operator, %>%. 
+* library(corrplot): The corrplot package is a graphical display of a correlation matrix, confidence interval....
+* library(grid): grid adds an nx by ny rectangular grid to an existing plot.
+* library(gridExtra): Provides a number of user-level functions to work with "grid" graphics, notably to arrange multiple grid-based plots on a page, and draw tables. 
+* library(visdat): Create preliminary exploratory data visualisations of an entire dataset to identify problems or unexpected features using 'ggplot2'.
+* library(moments): Compute skewness of a univariate distribution.
+* library(caret): Pre-processing transformation (centering, scaling etc.) can be estimated from the training data and applied to any data set with the same variables.
+library(nortest): Performs the Lilliefors (Kolmogorov-Smirnov) test for the composite hypothesis of normality,
+library(car): VIF Regression: A Fast Regression Algorithm For Large Data
 
 ### 6. Files
 
