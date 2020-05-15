@@ -18,7 +18,20 @@ This practice, a case study is developed to learn how to identify the relevant d
 
 ### 4. Methods
 
-*
+* Histograms
+* Box-Plots
+* Outliers removal
+* Q-Q Plot
+* Residual Vs Values
+* Hypothesis testing
+* Scatter Chart
+* Linear regression analysis 
+* Scaling and Normalization
+* Multidimensional Linear model
+* Confusion matrix
+* Multicolineality analysis
+* VIF Analysis
+* Skewness
 
 ### 5. Libraries
 
