@@ -14,7 +14,7 @@ This practice covers the second module of the subject "Typology and life cycle o
 
 ### 3. Purpose 
 
-This practice, a case study is developed to learn how to identify the relevant data for an analytical project and use the tools of integration, cleaning, validation and analysis of them
+This practice, a case study is developed to learn how to identify the relevant data for an analytical project and use the tools of integration, cleaning, validation and analysis of them. We also intend to develop models that help us to predict the quality of the product (wines).
 
 ### 4. Methods
 
@@ -28,6 +28,8 @@ This practice, a case study is developed to learn how to identify the relevant d
 * Linear regression analysis 
 * Scaling and Normalization
 * Multidimensional Linear model
+* Decision tree
+* Kmeans Clustering
 * Confusion matrix
 * Multicolineality analysis
 * VIF Analysis
@@ -52,8 +54,16 @@ This practice, a case study is developed to learn how to identify the relevant d
 * library(visdat): Create preliminary exploratory data visualisations of an entire dataset to identify problems or unexpected features using 'ggplot2'.
 * library(moments): Compute skewness of a univariate distribution.
 * library(caret): Pre-processing transformation (centering, scaling etc.) can be estimated from the training data and applied to any data set with the same variables.
-library(nortest): Performs the Lilliefors (Kolmogorov-Smirnov) test for the composite hypothesis of normality,
-library(car): VIF Regression: A Fast Regression Algorithm For Large Data
+* library(nortest): Performs the Lilliefors (Kolmogorov-Smirnov) test for the composite hypothesis of normality,
+* library(car): VIF Regression: A Fast Regression Algorithm For Large Data
+* library(e1071): Functions for latent class analysis, short time Fourier transform, fuzzy clustering, support vector machines, shortest path computation, bagged clustering, naive Bayes classifier.
+* library(party): A computational toolbox for recursive partitioning.
+* library(rpart): Recursive partitioning for classification, regression and survival trees
+* library(rpart.plot): Plot an rpart model
+* library(ROCR): ROC graphs, sensitivity/specificity curves, lift charts, and precision/recall plots
+* library(randomForest): Classification and regression based on a forest of trees using random inputs, based on Breiman (2001)
+* library(cluster): Methods for Cluster analysis.
+
 
 ### 6. Files
 
